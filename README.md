@@ -8,3 +8,9 @@ This project demonstrates basic Git operations including:
 - Staging and committing files
 - Branching and merging
 - Pushing to remote repositories
+
+## Getting Started
+Clone this repository and explore the Git commands used.
+
+## License
+This project is for learning purposes.
