@@ -1,0 +1,7 @@
+﻿## New Feature Details
+This is a new feature being developed in the feature/new-feature branch.
+
+Features added:
+- Enhanced functionality
+- Better performance
+- User-friendly interface
